@@ -24,16 +24,25 @@ const StyledLive = styled.section`
 `;
 
 const UltimaEsibizioneLive = () => (
-  <Element name="Ultima esibizione live" id="ultima-esibizione-live">
+  <Element name="Ultime esibizioni live" id="ultima-esibizione-live">
     <StyledLive className="section">
       <Container>
         <Container className="d-flex justify-content-center">
-          <Title size="h2" text="Ultima esibizione live" />
+          <Title size="h2" text="Ultime esibizioni live" />
         </Container>
         <div className="live-video">
           <iframe
+            src="https://www.youtube.com/embed/_3Tv7nsz2u4"
+            title="Nuova esibizione live di John Freedom"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
+        <div className="live-video">
+          <iframe
             src="https://www.youtube.com/embed/07ciIZ56sG8"
-            title="Ultima esibizione live di John Freedom"
+            title="Esibizione live di John Freedom"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
             loading="lazy"
